@@ -1,6 +1,6 @@
 ## Hi! <img src="https://raw.githubusercontent.com/aemmadi/aemmadi/master/wave.gif" width="30">
 
-I am Ruslan, a recent master in Computer Science, graduated from National Research University of Information Technologies, Mechanics and Optics. I am a tech enthusiast on programming since 2022. Always open to collaborate. Feel free to connect with me ruslan.luffy@gmail.com.
+I am Ruslan, a recent master in Computer Science, graduated from National Research University of Information Technologies, Mechanics and Optics. I am a tech enthusiast on programming since 2021. Always open to collaborate. Feel free to connect with me ruslan.luffy@gmail.com.
 
 ## ⚡ Technologies
 
